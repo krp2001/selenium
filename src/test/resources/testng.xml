@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+    INFO6255 Selenium suite (reference doc section 8.2 - lives in src/test/resources).
+
+    The five scenarios run top-to-bottom in ONE browser session (see BaseTest):
+    login + Duo happen once (Scenario 1), and every later scenario reuses that
+    session - satisfying "run automatically in sequence" (req 3) and the
+    "press Enter once for 2FA" rule.
+
+    Scenario 4 is the negative test and is EXPECTED to fail; TestNG continues to
+    Scenario 5 automatically (req 7). The ReportListener writes the HTML report
+    (reports/AutomationReport.html) at the end with the required columns.
+
+    Run:  mvn clean test        (opens Chrome; approve Duo once when prompted)
+-->
+<suite name="NEU-Selenium-Assignment-Suite" verbose="1">
+
+    <listeners>
+        <listener class-name="utils.ReportListener"/>
+    </listeners>
+
+    <test name="Scenario1_Transcript">
+        <classes>
+            <class name="tests.Scenario1_TranscriptTest"/>
+        </classes>
+    </test>
+
+    <test name="Scenario2_CanvasEvents">
+        <classes>
+            <class name="tests.Scenario2_CanvasEventsTest"/>
+        </classes>
+    </test>
+
+    <test name="Scenario3_LibraryRoom">
+        <classes>
+            <class name="tests.Scenario3_LibraryRoomTest"/>
+        </classes>
+    </test>
+
+    <test name="Scenario4_DatasetDownload">
+        <classes>
+            <class name="tests.Scenario4_DatasetDownloadTest"/>
+        </classes>
+    </test>
+
+    <test name="Scenario5_AcademicCalendar">
+        <classes>
+            <class name="tests.Scenario5_AcademicCalendarTest"/>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!--
+    Scenario 1 only - used for the first live validation run
+    (login + Duo + transcript + auto-PDF) before Scenarios 2-5 have their locators.
+    Run via run-scenario1.bat, or:
+      mvn clean test "-DsuiteFile=src/test/resources/testng-scenario1.xml"
+-->
+<suite name="NEU-Selenium-Scenario1" verbose="1">
+    <listeners>
+        <listener class-name="utils.ReportListener"/>
+    </listeners>
+    <test name="Scenario1_Transcript">
+        <classes>
+            <class name="tests.Scenario1_TranscriptTest"/>
+        </classes>
+    </test>
+</suite>

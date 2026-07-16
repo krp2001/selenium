@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Scenario 2 only - for isolated testing of the Canvas events flow. -->
+<suite name="NEU-Selenium-Scenario2" verbose="1">
+    <listeners>
+        <listener class-name="utils.ReportListener"/>
+    </listeners>
+    <test name="Scenario2_CanvasEvents">
+        <classes>
+            <class name="tests.Scenario2_CanvasEventsTest"/>
+        </classes>
+    </test>
+</suite>

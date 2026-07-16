@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Scenario 4 only - the negative test (expected to fail). -->
+<suite name="NEU-Selenium-Scenario4" verbose="1">
+    <listeners>
+        <listener class-name="utils.ReportListener"/>
+    </listeners>
+    <test name="Scenario4_DatasetDownload">
+        <classes>
+            <class name="tests.Scenario4_DatasetDownloadTest"/>
+        </classes>
+    </test>
+</suite>

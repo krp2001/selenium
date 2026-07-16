@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Scenario 5 only - for isolated testing of the Academic Calendar flow. -->
+<suite name="NEU-Selenium-Scenario5" verbose="1">
+    <listeners>
+        <listener class-name="utils.ReportListener"/>
+    </listeners>
+    <test name="Scenario5_AcademicCalendar">
+        <classes>
+            <class name="tests.Scenario5_AcademicCalendarTest"/>
+        </classes>
+    </test>
+</suite>
